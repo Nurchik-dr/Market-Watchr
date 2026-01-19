@@ -1,0 +1,11 @@
+.status-badge {
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  color: #fff;
+}
+
+.status-ok { background: #047857; }
+.status-price-loss { background: #dc2626; }
+.status-sales-loss { background: #ea580c; }
+.status-up { background: #1d4ed8; }

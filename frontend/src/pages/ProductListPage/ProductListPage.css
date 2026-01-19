@@ -1,0 +1,187 @@
+/* === HEADERS === */
+.page-header {
+  margin-bottom: 18px;
+}
+
+.page-title {
+  font-size: 1.28rem;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+
+.page-subtitle {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* === TOOLBAR === */
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+.filters-row {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* Inputs */
+.input-base,
+.select-base {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+}
+
+.input-base::placeholder {
+  color: var(--text-muted);
+}
+
+/* Export + time */
+.toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.last-updated {
+  color: var(--text-muted);
+  font-size: 0.8rem;
+}
+
+/* Button */
+.btn-secondary {
+  background: var(--bg-hover);
+  border: 1px solid var(--border);
+  color: var(--text-main);
+  font-size: 0.82rem;
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background .15s;
+}
+
+.btn-secondary:hover {
+  background: var(--bg-surface);
+}
+
+/* === GRID === */
+.cards-grid {
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* === CARDS === */
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: var(--shadow-soft);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color .15s, transform .15s;
+}
+
+.card:hover {
+  border-color: var(--blue);
+  transform: translateY(-2px);
+}
+
+.card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-label {
+  color: var(--text-muted);
+  font-size: 0.76rem;
+}
+
+.card-title {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.card-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+}
+
+.card-row-label {
+  color: var(--text-muted);
+}
+
+.card-row-markets {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+/* === SKELETON === */
+.card-skeleton {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  box-shadow: var(--shadow-soft);
+}
+
+.sk-line {
+  height: 12px;
+  background: var(--bg-hover);
+  border-radius: 4px;
+  margin-bottom: 6px;
+  opacity: 0.7;
+}
+
+.sk-line-1 {
+  width: 70%;
+}
+
+.sk-line-2 {
+  width: 40%;
+}
+
+.sk-badge {
+  width: 60px;
+  height: 14px;
+  border-radius: 6px;
+  background: var(--bg-hover);
+}
+.bar-fill-me {
+  background: var(--purple);
+}
+
+.my-price-panel {
+  margin-top: 10px;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.my-price-input {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  padding: 6px 8px;
+  font-size: 0.85rem;
+  color: var(--text-main);
+  width: 140px;
+}
+
+.detail-compare {
+  margin-top: 8px;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
