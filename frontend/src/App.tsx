@@ -23,7 +23,7 @@ const App: React.FC = () => {
               html.setAttribute("data-theme", theme === "dark" ? "light" : "dark");
             }}
           >
-            Тема
+            <i className="bi bi-moon-stars-fill"></i>
           </button>
 
           <Link

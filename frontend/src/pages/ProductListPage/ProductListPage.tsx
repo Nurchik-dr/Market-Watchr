@@ -349,16 +349,19 @@ const ProductListPage: React.FC = () => {
 
                                 <div className="card-row">
                                     <span className="card-row-label">Маркетплейсы</span>
-                                    <span className="card-row-value card-row-markets">
-                                        {markets}
-                                    </span>
+                                    <div className="card-row-value">
+                                        {p.marketplaces.map(m => (
+                                            <div key={m.name}>{m.name}</div>
+                                        ))}
+                                    </div>
+
                                 </div>
                             </Link>
                         );
                     })}
                 </div>
             )}
-            
+
         </section>
     );
 };
